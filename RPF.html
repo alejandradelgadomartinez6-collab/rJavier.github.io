@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rápidos y Furiosos - Fan Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #0c0c0c;
+            color: #f1f1f1;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23222"/><path d="M0,0 L100,100 M100,0 L0,100" stroke="%23333" stroke-width="1"/></svg>');
+            background-size: cover;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 3px solid #ff0000;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            color: #ff0000;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+            margin-bottom: 1rem;
+        }
+        
+        nav {
+            background-color: #222;
+            padding: 1rem 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 0 1.5rem;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #ff0000;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background-color: #1a1a1a;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+        }
+        
+        h2 {
+            color: #ff0000;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #ff0000;
+            padding-bottom: 0.5rem;
+        }
+        
+        .movie-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .movie-poster {
+            flex: 1;
+            min-width: 300px;
+            border: 3px solid #ff0000;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .movie-poster img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .movie-details {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .characters {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .character-card {
+            background-color: #222;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .character-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .character-img {
+            height: 200px;
+            background-color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+        }
+        
+        .character-info {
+            padding: 1rem;
+        }
+        
+        .character-info h3 {
+            color: #ffcc00;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background-color: #222;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            border-top: 3px solid #ff0000;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .movie-info {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RÁPIDOS Y FURIOSOS</h1>
+        <p>Vive tu vida un cuarto de milla a la vez</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#sinopsis">Sinopsis</a></li>
+            <li><a href="#personajes">Personajes</a></li>
+            <li><a href="#peliculas">Películas</a></li>
+            <li><a href="#galeria">Galería</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section id="sinopsis">
+            <h2>Sinopsis de la Saga</h2>
+            <div class="movie-info">
+                <div class="movie-poster">
+                    <!-- Imagen representativa en formato SVG para evitar dependencias externas -->
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450">
+                        <rect width="300" height="450" fill="#333"/>
+                        <text x="150" y="220" text-anchor="middle" fill="#fff" font-size="24">Póster de Rápidos y Furiosos</text>
+                        <rect x="20" y="250" width="260" height="50" fill="#ff0000" rx="5"/>
+                        <text x="150" y="280" text-anchor="middle" fill="#fff" font-size="20" font-weight="bold">RÁPIDOS Y FURIOSOS</text>
+                    </svg>
+                </div>
+                <div class="movie-details">
+                    <p>Rápidos y Furiosos es una franquicia de medios estadounidense centrada en una serie de películas de acción que se ocupan en gran medida de carreras callejeras. La saga también incluye cortometrajes, una serie de televisión, espectáculos en vivo, videojuegos y atracciones de parques temáticos.</p>
+                    <p>La saga comenzó en 2001 con The Fast and the Furious, que concernía a los mundos de las carreras callejeras ilegales y formó la base para las siguientes películas. La serie ha evolucionado para centrarse en el atraco, el espionaje y la familia, con elementos de acción.</p>
+                    <p>La temática central de la saga gira en torno a la lealtad, la familia y la superación personal, todo ello ambientado en un mundo de automóviles de alta potencia y acción trepidante.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="personajes">
+            <h2>Personajes Principales</h2>
+            <div class="characters">
+                <div class="character-card">
+                    <div class="character-img">Dominic Toretto</div>
+                    <div class="character-info">
+                        <h3>Dominic Toretto</h3>
+                        <p>Líder de la pandilla y experto piloto. Interpretado por Vin Diesel.</p>
+                    </div>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img">Brian O'Conner</div>
+                    <div class="character-info">
+                        <h3>Brian O'Conner</h3>
+                        <p>Ex policía que se une al grupo de Toretto. Interpretado por Paul Walker.</p>
+                    </div>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img">Letty Ortiz</div>
+                    <div class="character-info">
+                        <h3>Letty Ortiz</h3>
+                        <p>Experimentada piloto y interest amorosa de Dom. Interpretada por Michelle Rodriguez.</p>
+                    </div>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-img">Mia Toretto</div>
+                    <div class="character-info">
+                        <h3>Mia Toretto</h3>
+                        <p>Hermana de Dom y interest amorosa de Brian. Interpretada por Jordana Brewster.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="peliculas">
+            <h2>Películas de la Saga</h2>
+            <ol>
+                <li>Rápidos y Furiosos (2001)</li>
+                <li>2 Fast 2 Furious (2003)</li>
+                <li>Fast & Furious: Tokyo Drift (2006)</li>
+                <li>Fast & Furious (2009)</li>
+                <li>Fast Five (2011)</li>
+                <li>Fast & Furious 6 (2013)</li>
+                <li>Furious 7 (2015)</li>
+                <li>The Fate of the Furious (2017)</li>
+                <li>Fast & Furious 9 (2021)</li>
+                <li>Fast X (2023)</li>
+            </ol>
+        </section>
+        
+        <section id="galeria">
+            <h2>Galería</h2>
+            <p>Algunas de las escenas más emblemáticas de la saga:</p>
+            <!-- Aquí irían imágenes, pero usaremos placeholders -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                <div style="height: 150px; background: #333; display: flex; align-items: center; justify-content: center;">Escena de carrera</div>
+                <div style="height: 150px; background: #333; display: flex; align-items: center; justify-content: center;">Auto saltando</div>
+                <div style="height: 150px; background: #333; display: flex; align-items: center; justify-content: center;">Familia</div>
+                <div style="height: 150px; background: #333; display: flex; align-items: center; justify-content: center;">Explosión</div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Fan Page de Rápidos y Furiosos. Esta es una página de fans no oficial.</p>
+        <p>Para más información oficial, visita el sitio web de Universal Pictures.</p>
+    </footer>
+</body>
+</html>
